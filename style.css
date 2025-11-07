@@ -79,11 +79,28 @@ nav a, nav ul li a {
 /* style rules for footer */
 footer {
     background-color: #000;
+    border-top: 2px solid #3abc52;
+    padding-bottom: 20px;
 }
 
 footer img {
     display: none;
 }
+
+footer p {
+        display: block;
+        font-family: "JetBrains Mono", monospace;
+        margin-top: 15px;
+        padding-bottom: 5px;
+    }
+
+    footer a, footer p {
+        color: #3abc52;
+    }
+
+    .footer-list {
+        text-align: center;
+    }
 
 
 /* desktop */
@@ -112,7 +129,6 @@ footer img {
 
     /* style rules for footer */
     footer {
-        border-top: 2px solid #3abc52;
         padding-top: 20px
     }
 
@@ -132,23 +148,8 @@ footer img {
         width: 150px;
     }
 
-    footer p {
-        display: block;
-        font-family: "JetBrains Mono", monospace;
-        margin-top: 15px;
-        padding-bottom: 5px;
-    }
-
     .copy {
         font-size: 1.25em;
-    }
-
-    footer a, footer p {
-        color: #3abc52;
-    }
-
-    .footer-list {
-        text-align: center;
     }
 
     .footer-list a {
