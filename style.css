@@ -14,6 +14,14 @@
     text-align: center;
 }
 
+.top-space {
+    margin-top: 30px;
+}
+
+.bottom-space {
+    margin-bottom: 30px;
+}
+
 /* style rules for header and nav */
 .desk-header {
     display: none;
@@ -33,7 +41,7 @@ header {
 
 .logo {
     display: block;
-    width: 200px;
+    width: 220px;
     margin: 0 auto;
 }
 
@@ -43,6 +51,12 @@ header {
 
 nav ul li {
     list-style-type: none;
+}
+
+nav a:hover {
+    font-weight: 800;
+    transition-duration: 0.3s;
+    background-color: #111111;
 }
 
 nav a, nav ul li a {
@@ -76,6 +90,17 @@ nav a, nav ul li a {
     width: 100%;
 }
 
+/* style rules for main */
+main {
+    background-color: #000;
+    color: #3abc52;
+    margin-top: -225px;
+}
+
+h1, h2 {
+    font-family: "JetBrains Mono", monospace;;
+}
+
 /* style rules for footer */
 footer {
     background-color: #000;
@@ -102,6 +127,11 @@ footer p {
         text-align: center;
     }
 
+    .footer-list a {
+        display: block;
+        margin: 4px 0;
+    }
+
 
 /* desktop */
 @media screen and (min-width: 768px) {
@@ -115,6 +145,7 @@ footer p {
         grid-template-columns: auto auto;
         grid-gap: 5%;
         padding: 50px;
+        border-bottom: 2px solid #3abc52;
     }
 
     .desk-nav {
@@ -123,8 +154,20 @@ footer p {
         align-items: center;
     }
 
+    nav a:hover {
+        font-weight: 800;
+        text-decoration: underline;
+        background-color: #000;
+        transition-duration: 0.3s;
+    }
+
     .logo {
         width: 250px;
+    }
+
+    /* style rules for main */
+    main {
+        margin-top: 0;
     }
 
     /* style rules for footer */
@@ -150,10 +193,5 @@ footer p {
 
     .copy {
         font-size: 1.25em;
-    }
-
-    .footer-list a {
-        display: block;
-        margin: 4px 0;
     }
 }
